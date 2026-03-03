@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kritika Gupta | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">KG<span class="dot">.</span></div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" onclick="toggleNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- HERO / HOME -->
+  <header id="home" class="hero">
+    <div class="hero-text">
+      <span class="greeting">Hello, I'm</span>
+      <h1>Kritika<br /><em>Gupta</em></h1>
+      <p class="tagline">Full Stack Developer &amp; MCA Student — turning ideas into elegant digital experiences.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+
+    <div class="hero-photo">
+      <div class="photo-ring">
+        <img
+          src="profile.jpg"
+          alt="Kritika Gupta"
+        />
+      </div>
+      <div class="photo-badge">Full Stack Dev</div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <span class="section-label">01 — About</span>
+      <h2 class="section-title">About Me</h2>
+      <div class="about-grid">
+        <div class="about-bio">
+          <p>I'm <strong>Kritika Gupta</strong>, a dedicated MCA student at <strong>JIMS, affiliated to GGSIPU</strong>. I'm deeply interested in <strong>Full Stack Development</strong> and love building web applications that are both functional and beautiful.</p>
+          <p>I completed my graduation (BCA) from <strong>VIPS, affiliated to GGSIPU</strong>, and my schooling (Class 11 &amp; 12) under the <strong>CBSE board</strong>. Every step has strengthened my passion for technology.</p>
+
+          <h3 class="sub-heading">Skills</h3>
+          <div class="skill-tags">
+            <span>MERN Stack</span>
+            <span>Python</span>
+            <span>MySQL</span>
+            <span>DSA</span>
+            <span>HTML &amp; CSS</span>
+            <span>Full Stack Dev</span>
+          </div>
+        </div>
+
+        <div class="detail-cards">
+          <div class="detail-card">
+            <i class="fas fa-graduation-cap"></i>
+            <div>
+              <h4>Education</h4>
+              <p>MCA — JIMS (GGSIPU)</p>
+              <p>BCA — VIPS (GGSIPU)</p>
+              <p>11th &amp; 12th — CBSE Board</p>
+            </div>
+          </div>
+          <div class="detail-card">
+            <i class="fas fa-heart"></i>
+            <div>
+              <h4>Hobbies</h4>
+              <p>Gaming · Reading Books · Traveling · Learning New Things</p>
+            </div>
+          </div>
+          <div class="detail-card">
+            <i class="fas fa-code"></i>
+            <div>
+              <h4>Interest</h4>
+              <p>Full Stack Development</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOBBY SECTION -->
+  <section id="hobby" class="section hobby-section">
+    <div class="container">
+      <span class="section-label">02 — Hobbies</span>
+      <h2 class="section-title">Gaming — My Favorite Hobby</h2>
+      <div class="hobby-grid">
+        <div class="hobby-text">
+          <p>Gaming is where strategy meets creativity. Whether exploring open worlds or competing in multiplayer arenas, gaming keeps my reflexes sharp and my mind engaged with complex problem-solving challenges.</p>
+
+          <h3 class="sub-heading">Benefits of Gaming</h3>
+
+          <!-- 1.1 & 1.3: Ordered list with Delete buttons -->
+          <ol class="hobby-list" id="hobbyList">
+            <li>
+              Enhances problem-solving, strategic thinking, and decision-making under pressure.
+              <button class="delete-btn" onclick="deleteHobby(this)"><i class="fas fa-trash-alt"></i> Delete</button>
+            </li>
+            <li>
+              Improves hand-eye coordination and sharpens reaction times.
+              <button class="delete-btn" onclick="deleteHobby(this)"><i class="fas fa-trash-alt"></i> Delete</button>
+            </li>
+            <li>
+              Builds teamwork, communication, and collaboration skills through multiplayer experiences.
+              <button class="delete-btn" onclick="deleteHobby(this)"><i class="fas fa-trash-alt"></i> Delete</button>
+            </li>
+          </ol>
+
+          <!-- 1.1 & 1.2: Input box + Add button -->
+          <div class="hobby-input-wrap">
+            <input type="text" id="hobbyInput" placeholder="Add a new benefit..." />
+            <button class="btn btn-primary" onclick="addHobby()">
+              <i class="fas fa-plus"></i> Add
+            </button>
+          </div>
+
+        </div>
+        <div class="hobby-icons">
+          <div class="hobby-card"><i class="fas fa-gamepad"></i><span>Gaming</span></div>
+          <div class="hobby-card"><i class="fas fa-book-open"></i><span>Reading</span></div>
+          <div class="hobby-card"><i class="fas fa-plane-departure"></i><span>Traveling</span></div>
+          <div class="hobby-card"><i class="fas fa-lightbulb"></i><span>Learning</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <span class="section-label">03 — Projects</span>
+      <h2 class="section-title">My Projects</h2>
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="project-num">01</div>
+          <div class="project-icon"><i class="fas fa-store"></i></div>
+          <h3>E-Commerce Web App</h3>
+          <p>A full-stack MERN e-commerce platform with user authentication, product catalog, cart management, and Stripe payment integration.</p>
+          <div class="project-tags"><span>React</span><span>Node.js</span><span>MongoDB</span><span>Express</span></div>
+          <a href="https://github.com/Kritikagupta20" target="_blank" class="project-link"><i class="fab fa-github"></i> View on GitHub</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-num">02</div>
+          <div class="project-icon"><i class="fas fa-database"></i></div>
+          <h3>Student Management System</h3>
+          <p>A Python &amp; MySQL desktop application to manage student records, attendance tracking, and grade reporting with an intuitive GUI.</p>
+          <div class="project-tags"><span>Python</span><span>MySQL</span><span>Tkinter</span></div>
+          <a href="https://github.com/Kritikagupta20" target="_blank" class="project-link"><i class="fab fa-github"></i> View on GitHub</a>
+        </div>
+
+        <div class="project-card">
+          <div class="project-num">03</div>
+          <div class="project-icon"><i class="fas fa-tasks"></i></div>
+          <h3>Task Manager App</h3>
+          <p>A responsive task management application with priority tagging, real-time updates, and a clean React frontend backed by Express.js.</p>
+          <div class="project-tags"><span>React</span><span>Express</span><span>CSS</span></div>
+          <a href="https://github.com/Kritikagupta20" target="_blank" class="project-link"><i class="fab fa-github"></i> View on GitHub</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <span class="section-label">04 — Contact</span>
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-wrap">
+        <div class="contact-info">
+          <p>I'm open to internships, collaborations, and exciting projects. Don't hesitate to reach out!</p>
+          <div class="contact-item"><i class="fab fa-github"></i><a href="https://github.com/Kritikagupta20" target="_blank">github.com/Kritikagupta20</a></div>
+          <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>Delhi, India</span></div>
+        </div>
+
+        <!-- 2.1: Alert on form submission -->
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label for="cname">Name</label>
+            <input type="text" id="cname" name="name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Say hello..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message &nbsp;<i class="fas fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER — 3.1: Dynamic date & time -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <p>&copy; 2024 Kritika Gupta. Crafted with <i class="fas fa-heart" style="color:#c9a96e;"></i></p>
+        <p class="footer-clock"><i class="fas fa-clock"></i> <span id="footerDateTime"></span></p>
+      </div>
+      <div class="footer-socials">
+        <a href="https://github.com/Kritikagupta20" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       JAVASCRIPT
+       ============================================================ -->
+  <script src="script.js"></script>
+</body>
+</html>
